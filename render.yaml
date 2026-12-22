@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: kishan-vishwakarma-portfolio
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    # Optional: configure SPA fallback in Render dashboard if you add client-side routes.
